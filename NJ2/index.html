@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFF5F8">
+<meta name="robots" content="noindex, nofollow">
+<title>Uma surpresa para Jennifer Flores</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;500&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div id="lock" role="dialog" aria-modal="true" aria-labelledby="lockTitle">
+  <form class="lock-box" id="lockForm" autocomplete="off">
+    <div class="lock-emoji" aria-hidden="true">💌</div>
+    <h2 id="lockTitle">Uma surpresa te espera</h2>
+    <p class="hint" id="lockHint"></p>
+    <div class="lock-row">
+      <label for="lockInput" class="sr">Senha</label>
+      <input id="lockInput" type="password" placeholder="Digite a senha" autocapitalize="off" autocorrect="off" spellcheck="false">
+      <button type="button" id="lockEye" aria-label="Mostrar senha">👁</button>
+    </div>
+    <p class="lock-err" id="lockErr" role="alert" hidden>Senha incorreta. Tente de novo.</p>
+    <button class="btn" type="submit">Abrir ❤️</button>
+  </form>
+</div>
+<canvas id="sparkles" aria-hidden="true"></canvas>
+<div id="hearts" aria-hidden="true"></div>
+<button id="music" class="music" aria-pressed="false" aria-label="Ativar música instrumental">♪</button>
+
+<main>
+  <section id="abertura" class="screen">
+    <svg viewBox="0 0 200 200" class="hero-art" role="img" aria-label="Ursinho segurando um coração"><circle cx="55" cy="55" r="22" fill="#F4C7A9"/><circle cx="145" cy="55" r="22" fill="#F4C7A9"/><circle cx="55" cy="55" r="11" fill="#F7A8C4"/><circle cx="145" cy="55" r="11" fill="#F7A8C4"/><circle cx="100" cy="95" r="52" fill="#F4C7A9"/><ellipse cx="100" cy="112" rx="22" ry="17" fill="#FCE4EC"/><circle cx="80" cy="90" r="5" fill="#54263D"/><circle cx="120" cy="90" r="5" fill="#54263D"/><ellipse cx="100" cy="106" rx="6" ry="4.5" fill="#54263D"/><path d="M92 118q8 8 16 0" stroke="#54263D" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="68" cy="108" r="8" fill="#F7A8C4" opacity=".6"/><circle cx="132" cy="108" r="8" fill="#F7A8C4" opacity=".6"/><path d="M100 190c-38-26-46-46-30-58 12-9 26-2 30 8 4-10 18-17 30-8 16 12 8 32-30 58z" fill="#D6336C"/></svg>
+    <p class="kicker">Uma pequena surpresa para você...</p>
+    <h1 class="name">Jennifer Flores <span class="heart">❤️</span></h1>
+    <p class="sub">Preparei algo especial para uma pessoa que merece saber todos os dias o quanto é maravilhosa.</p>
+    <button class="btn" data-scroll="#mensagem">Clique para descobrir sua surpresa</button>
+    <button class="btn ghost" id="musicStart">🎧 Ativar trilha sonora</button>
+  </section>
+
+  <section id="mensagem" class="screen reveal">
+    <h2>Jennifer, este momento é seu!</h2>
+    <div class="prose" id="firstText">
+      <p>Antes de qualquer coisa, quero que você saiba de uma coisa: você é simplesmente maravilhosa.</p>
+      <p>E não estou falando apenas da sua beleza exterior. Estou falando do seu jeito, da sua personalidade, do seu sorriso e de todos aqueles pequenos detalhes que fazem você ser quem é.</p>
+      <p>Talvez você nem perceba, mas existe algo muito especial em você.</p>
+    </div>
+    <button class="btn ghost" data-scroll="#elogios">Continuar</button>
+  </section>
+
+  <section id="elogios" class="screen reveal">
+    <h2>Algumas coisas que você precisa lembrar</h2>
+    <p class="hint">Toque em cada cartão para ler um recado extra.</p>
+    <div class="cards" id="cards"></div>
+  </section>
+
+  <section id="segredo" class="screen reveal">
+    <h2>Posso te contar uma coisa?</h2>
+    <button class="btn" id="secretBtn">Quero saber ❤️</button>
+    <div class="prose secret" id="secretText" aria-live="polite" hidden>
+      <p>Jennifer, sabe o que é mais bonito em você?</p>
+      <p>É que você não precisa fazer esforço para ser especial. Você simplesmente é.</p>
+      <p>Existem milhares de pessoas no mundo, mas cada uma possui algo que a torna única. E você tem uma combinação de qualidades que merece ser admirada.</p>
+      <p>Nunca se diminua, nunca duvide da sua beleza e nunca esqueça o quanto você é importante.</p>
+    </div>
+  </section>
+
+  <section id="caixinhas" class="screen reveal">
+    <h2>Escolha uma caixinha...</h2>
+    <p class="hint">Cada uma guarda uma mensagem especial.</p>
+    <div class="boxes" id="boxes"></div>
+  </section>
+
+  <section id="galeria" class="screen reveal">
+    <h2>Pequenas fofuras para o seu dia</h2>
+    <p class="hint">Cada desenho carrega um carinho. Toque para ler.</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section id="packs" class="screen reveal">
+    <h2>Surpresas em pacotes</h2>
+    <p class="hint">Escolha um pacote e sorteie uma imagem com uma frase para você.</p>
+    <div class="chips" id="chips" role="group" aria-label="Pacotes"></div>
+    <div class="pack-card">
+      <div class="pack-img" id="packImg" aria-hidden="true">🎁</div>
+      <p class="pack-msg" id="packMsg" aria-live="polite">Toque em sortear para abrir sua primeira surpresa.</p>
+    </div>
+    <button class="btn" id="packBtn">Sortear surpresa ❤️</button>
+  </section>
+
+  <section id="motivos" class="screen reveal">
+    <h2>O potinho de motivos</h2>
+    <p class="hint">Sempre que precisar, tire um motivo para sorrir.</p>
+    <div class="jar" aria-hidden="true">🫙</div>
+    <p class="reason" id="reason" aria-live="polite">Seu primeiro motivo está esperando.</p>
+    <button class="btn" id="reasonBtn">Tirar um motivo ❤️</button>
+    <p class="hint" id="reasonCount"></p>
+  </section>
+
+  <section id="carta" class="screen reveal">
+    <h2>Uma carta para você</h2>
+    <article class="paper prose" id="letterText">
+      <p>Jennifer, fiz isso aqui porque acho que você merece ouvir algumas coisas que talvez eu não diga tantas vezes quanto deveria.</p>
+      <p>Primeiro: você é muito linda. E não é só aquele tipo de beleza que chama atenção de primeira. Tem algo no seu jeito que torna você ainda mais bonita.</p>
+      <p>Queria que você pudesse se enxergar um pouquinho da maneira que eu te enxergo. Talvez entendesse por que merece tantos elogios.</p>
+      <p>Não precisa ter um motivo especial para receber carinho, nem fazer algo extraordinário para ser admirada. Só o fato de ser você já é motivo suficiente.</p>
+      <p>E, sinceramente, espero que esse pequeno presente consiga melhorar seu dia, nem que seja por alguns minutos.</p>
+      <p>Ah, e não se acostume a esquecer o quanto você é linda. Porque, se depender de mim, vou fazer questão de te lembrar. ❤️</p>
+      <p class="sign">Com carinho,<br>Adrian, seu amor</p>
+    </article>
+  </section>
+
+  <section id="final" class="screen reveal">
+    <h2>Uma última coisa, Jennifer...</h2>
+    <div class="prose">
+      <p>Se algum dia você acordar se sentindo pouco especial, volte aqui e leia tudo novamente.</p>
+      <p class="chant">Você é linda.<br>Você é importante.<br>Você é incrível.<br>Você é única.</p>
+      <p>E nunca deve esquecer disso!</p>
+      <p class="sign">Com muito carinho, para Jennifer Flores. ❤️</p>
+    </div>
+    <button class="btn" id="again">Ler novamente ❤️</button>
+  </section>
+</main>
+<script src="script.js" defer></script>
+</body>
+</html>
